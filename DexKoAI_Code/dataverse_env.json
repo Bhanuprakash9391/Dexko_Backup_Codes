@@ -1,0 +1,8 @@
+{ 
+    "clientID": "892b5c2e-d728-4d89-b916-9a7b9fab81a6",
+    "clientsecret": "YOUR_CLIENT_SECRET",
+    "tenantID": "e2f282b8-0bf6-4ffc-aa93-1b7c3fd3e57d",
+    "environmentURI": "https://dexkoglobal-dev.crm.dynamics.com/",
+    "authorityBase": "https://login.microsoftonline.com/",
+    "scopeSuffix": ".default"
+}
