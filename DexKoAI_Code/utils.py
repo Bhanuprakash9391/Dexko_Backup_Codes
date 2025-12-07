@@ -7,7 +7,7 @@
 # import re
 
 # account_name = "sadexkostage"
-# connection_string = "DefaultEndpointsProtocol=https;AccountName=sadexkostage;AccountKey=YOUR_STORAGE_ACCOUNT_KEY;EndpointSuffix=core.windows.net"
+# connection_string = "YOUR_CONNECTION_STRING_HERE"
 
 # data_directory_name="Data"
 # processsed_directory_name="ProcessedFiles"
@@ -88,7 +88,7 @@
 # def remove_single_file_from_blob(container_name,file):
 #     blob_service = BlobServiceClient.from_connection_string(connection_string)
 #     container = ContainerClient.from_connection_string(
-#     conn_str="DefaultEndpointsProtocol=https;AccountName=sadexkostage;AccountKey=YOUR_STORAGE_ACCOUNT_KEY;EndpointSuffix=core.windows.net",
+#     conn_str="YOUR_CONNECTION_STRING_HERE",
 #     container_name=container_name) 
 #     remove_blob = blob_service.get_blob_client(container_name, file)
 #     remove_blob.delete_blob()
@@ -97,7 +97,7 @@
 # def remove_files_from_blob(container_name,input_folder):
 #     blob_service = BlobServiceClient.from_connection_string(connection_string)
 #     container = ContainerClient.from_connection_string(
-#     conn_str="DefaultEndpointsProtocol=https;AccountName=sadexkostage;AccountKey=YOUR_STORAGE_ACCOUNT_KEY;EndpointSuffix=core.windows.net",
+#     conn_str="YOUR_CONNECTION_STRING_HERE",
 #     container_name=container_name)
 #     blob_list = list(container.list_blobs(input_folder))
 #     if len(blob_list)>0:
@@ -133,7 +133,7 @@ from datetime import datetime
 
 
 account_name = "sadexkodev"
-connection_string = "DefaultEndpointsProtocol=https;AccountName=sadexkodev;AccountKey=YOUR_STORAGE_ACCOUNT_KEY;EndpointSuffix=core.windows.net"
+connection_string = "YOUR_CONNECTION_STRING_HERE"
 
 data_directory_name="Data"
 processsed_directory_name="ProcessedFiles"
@@ -230,7 +230,7 @@ def copy_file_to_directory(base_folder,folder_type,file_path):
 def remove_single_file_from_blob(container_name,file):
     blob_service = BlobServiceClient.from_connection_string(connection_string)
     container = ContainerClient.from_connection_string(
-    conn_str="DefaultEndpointsProtocol=https;AccountName=sadexkodev;AccountKey=YOUR_STORAGE_ACCOUNT_KEY;EndpointSuffix=core.windows.net",
+    conn_str="YOUR_CONNECTION_STRING_HERE",
     container_name=container_name) 
     remove_blob = blob_service.get_blob_client(container_name, file)
     remove_blob.delete_blob()
@@ -239,7 +239,7 @@ def remove_single_file_from_blob(container_name,file):
 def remove_files_from_blob(container_name,input_folder):
     blob_service = BlobServiceClient.from_connection_string(connection_string)
     container = ContainerClient.from_connection_string(
-    conn_str="DefaultEndpointsProtocol=https;AccountName=sadexkodev;AccountKey=YOUR_STORAGE_ACCOUNT_KEY;EndpointSuffix=core.windows.net",
+    conn_str="YOUR_CONNECTION_STRING_HERE",
     container_name=container_name)
     blob_list = list(container.list_blobs(input_folder))
     if len(blob_list)>0:

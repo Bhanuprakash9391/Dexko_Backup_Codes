@@ -7,10 +7,10 @@ start_time = datetime.now()
 log_folder="Log"
 log_file_info_name="12-31-2024.log"
 bronze_container = ContainerClient.from_connection_string(
-    conn_str="DefaultEndpointsProtocol=https;AccountName=sadexkodev;AccountKey=YOUR_STORAGE_ACCOUNT_KEY;EndpointSuffix=core.windows.net",
+    conn_str="YOUR_CONNECTION_STRING_HERE",
     container_name="bronze")
 silver_container = ContainerClient.from_connection_string(
-    conn_str="DefaultEndpointsProtocol=https;AccountName=sadexkodev;AccountKey=YOUR_STORAGE_ACCOUNT_KEY;EndpointSuffix=core.windows.net",
+    conn_str="YOUR_CONNECTION_STRING_HERE",
     container_name="silver")
 # silver_blob_list = silver_container.list_blobs("Data/Data/")
 # all_files=list(silver_blob_list)
