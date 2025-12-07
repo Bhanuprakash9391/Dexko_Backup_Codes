@@ -80,19 +80,19 @@ if __name__ == "__main__":
     LOG_FILE_ERROR = log_file_name_pattern+'.err'
     logger=log_file.get_logger(LOG_FORMAT, LOG_NAME, LOG_FILE_INFO, LOG_FILE_ERROR)
     logger.info("Document Classification and Information Extraction process is initiated.")
-    #container = ContainerClient.from_connection_string(conn_str="DefaultEndpointsProtocol=https;AccountName=sadexko;AccountKey=YOUR_STORAGE_ACCOUNT_KEY;EndpointSuffix=core.windows.net", container_name="bronze")
+    #container = ContainerClient.from_connection_string(conn_str="YOUR_CONNECTION_STRING_HERE", container_name="bronze")
     bronze_container = ContainerClient.from_connection_string(
-    conn_str="DefaultEndpointsProtocol=https;AccountName=sadexkodev;AccountKey=YOUR_STORAGE_ACCOUNT_KEY;EndpointSuffix=core.windows.net",
+    conn_str="YOUR_CONNECTION_STRING_HERE",
     container_name="bronze")
     
     bronze_blob_list = bronze_container.list_blobs("Data")
     
     silver_container = ContainerClient.from_connection_string(
-    conn_str="DefaultEndpointsProtocol=https;AccountName=sadexkodev;AccountKey=YOUR_STORAGE_ACCOUNT_KEY;EndpointSuffix=core.windows.net",
+    conn_str="YOUR_CONNECTION_STRING_HERE",
     container_name="silver")
     
     gold_container = ContainerClient.from_connection_string(
-    conn_str="DefaultEndpointsProtocol=https;AccountName=sadexkodev;AccountKey=YOUR_STORAGE_ACCOUNT_KEY;EndpointSuffix=core.windows.net",
+    conn_str="YOUR_CONNECTION_STRING_HERE",
     container_name="gold")
     
     #print("blob length is",list(blob_list))
@@ -576,4 +576,3 @@ if __name__ == "__main__":
     utils.upload_file_to_blob(LOG_FILE_ERROR,start_time,"silver",log_folder,log_file_err_name)
     #LOG_FILE_INFO = log_file_name_pattern+'.log'
     #LOG_FILE_ERROR = log_file_name_pattern+'.err'
-    
